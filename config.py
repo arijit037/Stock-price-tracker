@@ -1,0 +1,1 @@
+PRICE_ALERT = 200
